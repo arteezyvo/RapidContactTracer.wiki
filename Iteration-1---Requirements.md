@@ -10,7 +10,7 @@ We develop a web application that collects data from the Wellness Screening in o
 * Send notification via emails when there is a COVID case in campus.
 * Send out emails about the testing center information.
 ## UML Use Case Diagram
-![](https://user-images.githubusercontent.com/71451066/93544424-ad024480-f923-11ea-9ea7-b1f7145392ab.png)
+![](https://user-images.githubusercontent.com/71451066/93550805-e0e46680-f931-11ea-94c0-b0c2c14f11de.png)
 ## UI Sketches
 ![](file:///C:/Users/ASUS/Desktop/Screen%201.png)
 ## Key use-cases
