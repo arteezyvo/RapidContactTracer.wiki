@@ -12,7 +12,7 @@ We develop a web application that collects data from the Wellness Screening in o
 ## UML Use Case Diagram
 ![](https://user-images.githubusercontent.com/71451066/93550805-e0e46680-f931-11ea-94c0-b0c2c14f11de.png)
 ## UI Sketches
-![](file:///C:/Users/ASUS/Desktop/Screen%201.png)
+![](https://user-images.githubusercontent.com/71451066/93552147-5e5da600-f935-11ea-990f-f8ccd32835a6.png)
 ## Key use-cases
 ## Architecture
 
