@@ -14,6 +14,7 @@ We develop a web application that collects data from the Wellness Screening in o
 ## UI Sketches
 ![](https://user-images.githubusercontent.com/71451066/93552147-5e5da600-f935-11ea-990f-f8ccd32835a6.png)
 ## Key use-cases
+![](https://user-images.githubusercontent.com/71451066/93555771-9c11fd00-f93c-11ea-92a1-fc63c9f3ebf4.png)
 ## Architecture
 
 
