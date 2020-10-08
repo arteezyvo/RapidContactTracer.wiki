@@ -11,7 +11,7 @@ We develop a web application that collects data from the Wellness Screening in o
 * Send out emails about the testing center information.
 * Allow professor to check to see who is in quarantine.
 ## UML Use Case Diagram
-![](https://user-images.githubusercontent.com/71451066/95392078-c1e84d00-08bd-11eb-8875-85e11a19b197.png)
+![](https://user-images.githubusercontent.com/71451066/95416374-2d4f1080-08f8-11eb-848f-56aa6652321c.png)
 ## UI Sketches
 ![](https://user-images.githubusercontent.com/65977877/95395957-72a61a80-08c5-11eb-8212-5317bb93e751.PNG)
 ## Key use-cases
