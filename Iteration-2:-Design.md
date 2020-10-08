@@ -20,7 +20,7 @@ We develop a web application that collects data from the Wellness Screening in o
 
 ![](https://user-images.githubusercontent.com/65977877/95397345-9ae34880-08c8-11eb-85cf-f9b73fd25052.PNG)
 ## Architecture
-![](https://user-images.githubusercontent.com/56277195/95415451-e5c78500-08f5-11eb-950f-977280cd4748.png)
+![](https://user-images.githubusercontent.com/56277195/95415921-270c6480-08f7-11eb-8f51-3802bc8c474c.png)
 ## Initial Code
 Our initial code is currently coded for the UI using HTML and CSS. The only interaction with JavaScript is the "Sign In" button. When you click on the "Sign In" button, it will pop up a box for you to input your username and password. 
 
