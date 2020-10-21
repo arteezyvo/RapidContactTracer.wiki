@@ -10,7 +10,7 @@
 ### Definitions, acronyms, and abbreviations
 ### References
 ## Current system
-* We have the basic layout of the site done with the only basic functionality is the Sign-in button. Our initial code is currently coded for the UI using HTML and CSS. The only interaction with JavaScript is the "Sign In" button. When you click on the "Sign In" button, it will pop up a box for you to input your username and password. 
+* We have the basic layout of the site done with the only basic functionality is the Sign in button. Our initial code is currently coded for the UI using HTML and CSS. The only interaction with JavaScript is the "Sign In" button. When you click on the "Sign In" button, it will pop up a box for you to input your username and password. 
 ## Proposed system
 ### Overview
 ### Functional requirements
