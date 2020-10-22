@@ -13,6 +13,7 @@
 ### References
 ## Current system
 * how things are right now (not meaning the current software), it's the current world system, like what software is currently being use in the world, etc
+* try and use diagram (to show the activity)
 ## Proposed system
 ### Overview
 ### Functional requirements
