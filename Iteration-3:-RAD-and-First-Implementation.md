@@ -7,6 +7,7 @@
 ### Purpose of the system
 * To automate the contact tracing of Covid-19 patient.
 ### Scope of the system
+* Who is affected by this program
 ### Objectives and success criteria of the project
 ### Definitions, acronyms, and abbreviations
 * We use Covid-19, coronavirus, covid interchangeably. They all meant the virus that is currently sweeping the world.
