@@ -12,7 +12,7 @@
 * We use Covid-19, coronavirus, covid interchangeably. They all meant the virus that is currently sweeping the world.
 ### References
 ## Current system
-* We have the basic layout of the site done with the only basic functionality is the Sign in button. Our initial code is currently coded for the UI using HTML and CSS. The only interaction with JavaScript is the "Sign In" button. When you click on the "Sign In" button, it will pop up a box for you to input your username and password. 
+* how things are right now (not meaning the current software), it's the current world system, like what software is currently being use in the world, etc
 ## Proposed system
 ### Overview
 ### Functional requirements
