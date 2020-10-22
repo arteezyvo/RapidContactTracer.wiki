@@ -65,3 +65,6 @@
 * How is the flow of the activity on the screen (or screen to screen)
 * i.e: start with the user coming to the system, create an account (next time, log-in screen, another time: report you are here, etc, etc)
 ## Glossary
+
+## Note
+* Have individual code file for each function (like log-in and seating chart or email stuff are all in sub-directory connecting to the main file) 
