@@ -5,6 +5,7 @@
 * Nam Bui
 ## Introduction
 ### Purpose of the system
+* To automate the contact tracing of Covid-19 patient.
 ### Scope of the system
 ### Objectives and success criteria of the project
 ### Definitions, acronyms, and abbreviations
