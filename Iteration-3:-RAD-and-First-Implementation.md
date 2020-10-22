@@ -5,12 +5,12 @@
 * Nam Bui
 ## Introduction
 ### Purpose of the system
-* To automate the contact tracing of Covid-19 patient (make this a paragraph).
+* i.e: To automate the contact tracing of Covid-19 patient (make this a paragraph).
 ### Scope of the system
 * Who is affected by this program
 ### Objectives and success criteria of the project
 ### Definitions, acronyms, and abbreviations
-* We use Covid-19, coronavirus, covid interchangeably. They all meant the virus that is currently sweeping the world.
+* i.e: We use Covid-19, coronavirus, covid interchangeably. They all meant the virus that is currently sweeping the world.
 ### References
 ## Current system
 * how things are right now (not meaning the current software), it's the current world system, like what software is currently being used in the world, etc
@@ -44,7 +44,7 @@
 #### Packaging
 #### Legal
 * Constrain of the program in regard to the law
-* User privacy
+* i.e: User privacy
 ### System models
 * the main part (the driving force of how we design the system) (diagram oriented)
 #### Scenarios
