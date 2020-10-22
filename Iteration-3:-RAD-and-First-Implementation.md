@@ -46,9 +46,22 @@
 * Constrain of the program in regard to the law
 * User privacy
 ### System models
+* the main part (the driving force of how we design the system) (diagram oriented)
 #### Scenarios
+* explain the actor interacting with the system
+* i.e: student interacting, get an email from the system (that the system get reported from a student with symptom), so this student now get a notification to go to testing (after testing go stay quarantine till testing is done then the test is done and the system get the test result and if positive send notifications to all the near-by student, and repeat to all those nearby students if still positive)
+* i.e: look at infected student schedule, and look at the seating chart. This system has to talk to the registration system to get the seating chart (system interfacing with another system as a use case) 
 #### Use case model
+* put all those user case from scenarios into 1 picture 
 #### Object model
+* mostly domain object
+* i.e: student, professor, timer, seating chart, etc
 #### Dynamic model
+* basically who is talking to who and how this happened (how these objects interact with each other)
+* all these actions are code functions 
+i.e: https://blackboard.angelo.edu/bbcswebdav/pid-2732347-dt-content-rid-26327148_2/courses/12040.202110/uml-state-chart-diagram-weather-station.jpg
 #### User interface—navigational paths and screen mock-ups
+* do this graphically if possible
+* How is the flow of the activity on the screen (or screen to screen)
+* i.e: start with the user coming to the system, create an account (next time, log-in screen, another time: report you are here, etc, etc)
 ## Glossary
