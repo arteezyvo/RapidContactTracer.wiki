@@ -59,7 +59,7 @@
 #### Dynamic model
 * basically who is talking to who and how this happened (how these objects interact with each other)
 * all these actions are code functions 
-i.e: https://blackboard.angelo.edu/bbcswebdav/pid-2732347-dt-content-rid-26327148_2/courses/12040.202110/uml-state-chart-diagram-weather-station.jpg
+* i.e: https://blackboard.angelo.edu/bbcswebdav/pid-2732347-dt-content-rid-26327148_2/courses/12040.202110/uml-state-chart-diagram-weather-station.jpg
 #### User interface—navigational paths and screen mock-ups
 * do this graphically if possible
 * How is the flow of the activity on the screen (or screen to screen)
