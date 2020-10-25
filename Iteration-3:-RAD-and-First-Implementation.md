@@ -5,7 +5,7 @@
 * Nam Bui
 ## Introduction
 ### Purpose of the system
-* With Covid-19 on the rise again throughout the country, its effects are visible even in our school Angelo State University. As such, we develop Rapid Contact Tracer, an automatic system that traces who has been in contact with potentially infected students. Its purpose is to drastically reduce the time and manpower needed to determine the potential infected student within the school. We hope with this system in place, our school would have a better chance of combating Covid-19. 
+* With Covid-19 on the rise again throughout the country, its effects are visible even in our school Angelo State University. Currently, combating Covid-19 is very time-consuming and full of potential human errors, with people manually checking seating charts and emailing nearby students. The processes shave away too much precious time, especially when dealing with a contagious disease such as Covid-19. As such, we develop Rapid Contact Tracer, an automatic system with its main function is to trace who has been in contact with potentially infected students. Its purpose is to drastically reduce the time and manpower needed to determine the potential infected student within the school. We hope with this system in place, our school would have a better chance of combating Covid-19. 
 ### Scope of the system
 * Who is affected by this program
 ### Objectives and success criteria of the project
