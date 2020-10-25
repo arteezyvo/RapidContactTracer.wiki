@@ -12,7 +12,7 @@
 ### Definitions, acronyms, and abbreviations
 * i.e: We use Covid-19, coronavirus, covid interchangeably. They all meant the virus that is currently sweeping the world.
 ### References
-#### We use data from the CDC to weight the symptoms in our Wellness Screening Quiz
+#### We use data from the CDC to weight between the symptoms in our Wellness Screening Quiz.
 * CDC. (2020, May 13). Symptoms of Coronavirus. Retrieved October 25, 2020, from https://www.cdc.gov/coronavirus/2019-ncov/symptoms-testing/symptoms.html
 * CDC. (2020, October 06). Similarities and Differences between Flu and COVID-19​. Retrieved October 25, 2020, from https://www.cdc.gov/flu/symptoms/flu-vs-covid19.htm
 ## Current system
