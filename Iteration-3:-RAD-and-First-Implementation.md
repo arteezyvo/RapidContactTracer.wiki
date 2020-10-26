@@ -86,8 +86,7 @@
 #### Use case model
 
 #### Object model
-* mostly domain object
-* i.e: student, professor, timer, seating chart, etc
+![](https://user-images.githubusercontent.com/56277195/97127399-80ea9800-1707-11eb-9145-dd8b879536b2.png)
 #### Dynamic model
 * basically who is talking to who and how this happened (how these objects interact with each other)
 * all these actions are code functions 
