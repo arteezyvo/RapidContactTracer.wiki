@@ -120,7 +120,7 @@ The system shall generate each day and send emails to a list of students who had
 * The student had an internet connection problem. His/her answers are not recorded. Students can check in their profiles and resubmit the questions. 
 
 #### Use case model
-
+![](https://user-images.githubusercontent.com/71451066/97133813-2eb27280-1719-11eb-92ed-d3f55f0d0720.png)
 #### Object model
 ![](https://user-images.githubusercontent.com/56277195/97127399-80ea9800-1707-11eb-9145-dd8b879536b2.png)
 #### Dynamic model
