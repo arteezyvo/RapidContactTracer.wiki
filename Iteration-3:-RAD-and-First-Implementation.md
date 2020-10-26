@@ -105,9 +105,9 @@
 * Minh is a student at ASU. One day, she tested covid-19 and the result was positive. She wanted to inform her classmates so that they could take the test but she did not have their contact information. Also, she doesn't want her identity to be known. She filled in the wellness screening and it took a record of it but the app could not track who her classmates were to warn them about the risk. She remembered that ASU has a contact tracer that has all the seating charts of her classes and it can notify her classmates without exposing her identity. She logged in on the contact tracing website on her mobile phone using her ASU email, filled in some questions. She received an email confirming her case and a countdown for her self-quarantine and some suggestions for testing centers for the next tests. Her professors would be informed so she did not need to write to all of them to notify about her absence. 
 ##### Using Rapid contact tracer
 ###### Initial assumption: 
-* A student with a positive test result that has an internet connection on a laptop, pc, or mobile phone. He/she has logged on to our website. 
-* A healthy student that wants to stay healthy and keep the Ramfam safe. He/she has logged in to our website. 
-* A student that traveled from another state and had to self-quarantine 14 days, tested negative. 
+* Student type(a): a student with a positive test result that has an internet connection on a laptop, pc, or mobile phone. He/she has logged on to our website. 
+* Student type(b): a healthy student that wants to stay healthy and keep the Ramfam safe. He/she has logged in to our website. 
+* Student type(c): A student that traveled from another state and had to self-quarantine 14 days, tested negative. 
 ###### Normal:
 * The professors fill in the seating charts at the beginning of the semester. The professor can update if there are any changes to the seating chart. Seating charts are available to view for students in his class.
 * The student filled in three questions. The server will send an email back to verify the test results or the plane ticket. The student confirms. Then the answers go to our server and our program works with the data. If they were in type (a) or (c), the quarantine time of 14 days will automatically start for them. If they were in type (a), our program would go through all the seating charts of every class that he/she took to find out who was close to him/her. Then, the program will send an email to notify the professors and send an email of testing information to these students to encourage them to test for the covid-19. 
@@ -119,7 +119,8 @@
 * The student had an internet connection problem. His/her answers are not recorded. Students can check in their profiles and resubmit the questions. 
 
 #### Use case model
-![](https://user-images.githubusercontent.com/71451066/97133813-2eb27280-1719-11eb-92ed-d3f55f0d0720.png)
+![](https://user-images.githubusercontent.com/65977877/97139372-5a892480-1728-11eb-8661-31524c9bf09b.PNG)
+![](https://user-images.githubusercontent.com/65977877/97139373-5b21bb00-1728-11eb-9e03-1468011d1605.PNG)
 #### Object model
 ![](https://user-images.githubusercontent.com/56277195/97127399-80ea9800-1707-11eb-9145-dd8b879536b2.png)
 #### Dynamic model
