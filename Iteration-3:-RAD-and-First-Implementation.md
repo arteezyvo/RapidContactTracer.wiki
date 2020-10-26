@@ -74,7 +74,7 @@
 * Log-in
 ![](https://user-images.githubusercontent.com/71451066/97128433-564e0e80-170a-11eb-8620-68657ea38cdc.png)
 * Start Wellness Screening Quiz
-![](https://user-images.githubusercontent.com/71451066/97128435-56e6a500-170a-11eb-81a8-b833f3081fcc.png)
+![](https://user-images.githubusercontent.com/71451066/97128552-a927c600-170a-11eb-884e-0e5405c03566.png)
 * Submit Wellness Screening Quiz
 ![](https://user-images.githubusercontent.com/71451066/97128437-56e6a500-170a-11eb-9283-bfa1793210bc.PNG)
 #### Packaging
