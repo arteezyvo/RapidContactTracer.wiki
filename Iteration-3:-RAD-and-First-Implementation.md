@@ -44,17 +44,12 @@
 ### Overview
 * With the new system (our system) coming, explain how thing will be done in our system (a couple of paragraphs)
 ### Functional requirements
-* Put most of it in diagram format
-* What are the very basic part of the system (step by step)
-* User function (function can use it too)
-
 * A user shall be able to search the information (name, location, how to make appointments) for all testing centers in San Angelo. 
 * A user shall automatically receive a notification email of their risk if their seat were next to a positive case, enclosed with testing center information. The positive case’s identity shall be anonymous. 
 * A user shall be able to check if he had contact with any infected case on the web and see the seating charts of all the classes that he attends.
 * A user shall be able to log in and report daily health status: if he had symptoms or positive results of the covid-19 test, or if he just came back from another state.
 * A user shall be able to check his quarantine time(counting from 14 to 0) if he had entered that he came back from another state or country, or if he had the positive testing result.
 The system shall generate each day and send emails to a list of students who had positive test results, a list of students who were close to those infected students in that class, and a list of professors of those classes.
-
 ### Nonfunctional requirements
 ##### Product requirement:
 * All information and lists of students and email lists should be updated once every 24 hours. The website should be available 24/24. Downtime for maintenance should be informed in advance by mail. The website interface should be user-friendly. 
@@ -64,12 +59,6 @@ The system shall generate each day and send emails to a list of students who had
 * The system shall keep the identity of all infected students and faculties anonymous. 
 * The system will ensure email security is provided and there are no affiliate links, malware, or phishing attempts in every email sent by the system.
 #### Usability
-* user expectation
-* How user friendly is the user interface
-* i.e: no need for prior training
-* Also include user experience (the flow of thing between page and page)
-* i.e when the user switch between laptop and desktop the thing still works
-
 ##### Ease of use: 
 ###### Goal: students and professors can use the program with no training. 
 * Requirements: There must be at least two videos to introduce how to use the website to students. The percentage of students who watched the video and made an error compared to the total users should be lower than 1/100.
@@ -111,15 +100,9 @@ The system shall generate each day and send emails to a list of students who had
 * Users will be asked to sign up to create their account when they first visit the web application.
 * There are many functions on the web applications that users can use such as About for website's information, seating charts in their classes, and testing information.
 #### Legal
-* Constrain of the program in regard to the law
-* i.e: User privacy
+* We as the creator of Rapid Contact Tracer will not trade, sell our users' information in anyway shape, or form. All data will be used purely for the academic purpose of this project and will be kept safe to the best of our ability. 
 ### System models
-* the main part (the driving force of how we design the system) (diagram oriented)
 #### Scenarios
-* explain the actor interacting with the system
-* i.e: student interacting, get an email from the system (that the system get reported from a student with symptom), so this student now get a notification to go to testing (after testing go stay quarantine till testing is done then the test is done and the system get the test result and if positive send notifications to all the near-by student, and repeat to all those nearby students if still positive)
-* i.e: look at infected student schedule, and look at the seating chart. This system has to talk to the registration system to get the seating chart (system interfacing with another system as a use case) 
-
 * Minh is a student at ASU. One day, she tested covid-19 and the result was positive. She wanted to inform her classmates so that they could take the test but she did not have their contact information. Also, she doesn't want her identity to be known. She filled in the wellness screening and it took a record of it but the app could not track who her classmates were to warn them about the risk. She remembered that ASU has a contact tracer that has all the seating charts of her classes and it can notify her classmates without exposing her identity. She logged in on the contact tracing website on her mobile phone using her ASU email, filled in some questions. She received an email confirming her case and a countdown for her self-quarantine and some suggestions for testing centers for the next tests. Her professors would be informed so she did not need to write to all of them to notify about her absence. 
 ##### Using Rapid contact tracer
 ###### Initial assumption: 
@@ -145,6 +128,3 @@ The system shall generate each day and send emails to a list of students who had
 #### User interface—navigational paths and screen mock-ups
 ![](https://user-images.githubusercontent.com/71451066/97128960-b42f2600-170b-11eb-8d28-1de7472509db.png)
 ## Glossary
-
-## Note
-* Have individual code file for each function (like log-in and seating chart or email stuff are all in sub-directory connecting to the main file) 
