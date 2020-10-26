@@ -38,18 +38,17 @@
 ### Overview
 * Currently in the school, tracing students potentially infected Covid-19 is all being done manually. From getting the information from Wellness Screening to checking with the seating charts to emailing closeby students, it's all manual work that someone needs to do. Rapid Contact Tracer will automate all of that. This will free up resources to be put elsewhere while also save on precious time that could mean the difference between 1 new case and 10 new cases.
 ## Current system
-* how things are right now (not meaning the current software), it's the current world system, like what software is currently being used in the world, etc
-* try and use diagram (to show the activity)
+* All over the world there are multiple systems designated to deal with Covid-19. From apps to track the data and show the trend of the disease to apps that notify you if you are too close to a person that has been in contact with Covid-19. However, from my time researching, there has not been a lot, if any fully fleshed-out system that automatically tracks potentially infected patients. 
 ## Proposed system
 ### Overview
-* With the new system (our system) coming, explain how thing will be done in our system (a couple of paragraphs)
+* Our system will automatically track potentially infected students. This will drastically reduce the time and manpower needed to determine the potential infected student within the school. This will free up resources to be put elsewhere while also save on precious time that could mean the difference between 1 new case and 10 new cases. Rapid Contact Tracer would also allow students to safely do the test needed to determine if they have Covid-19 without needing to physically come to the test center and risk transmitting/getting the disease. Not only that, Rapid Contact Tracer would provide tools for professors to have a clearer view of the coronavirus situation in their classrooms. 
 ### Functional requirements
 * A user shall be able to search the information (name, location, how to make appointments) for all testing centers in San Angelo. 
 * A user shall automatically receive a notification email of their risk if their seat were next to a positive case, enclosed with testing center information. The positive case’s identity shall be anonymous. 
 * A user shall be able to check if he had contact with any infected case on the web and see the seating charts of all the classes that he attends.
 * A user shall be able to log in and report daily health status: if he had symptoms or positive results of the covid-19 test, or if he just came back from another state.
 * A user shall be able to check his quarantine time(counting from 14 to 0) if he had entered that he came back from another state or country, or if he had the positive testing result.
-The system shall generate each day and send emails to a list of students who had positive test results, a list of students who were close to those infected students in that class, and a list of professors of those classes.
+* The system shall generate each day and send emails to a list of students who had positive test results, a list of students who were close to those infected students in that class, and a list of professors of those classes.
 ### Nonfunctional requirements
 ##### Product requirement:
 * All information and lists of students and email lists should be updated once every 24 hours. The website should be available 24/24. Downtime for maintenance should be informed in advance by mail. The website interface should be user-friendly. 
@@ -128,3 +127,9 @@ The system shall generate each day and send emails to a list of students who had
 #### User interface—navigational paths and screen mock-ups
 ![](https://user-images.githubusercontent.com/71451066/97128960-b42f2600-170b-11eb-8d28-1de7472509db.png)
 ## Glossary
+* We use **Covid-19, coronavirus, covid** interchangeably. They all meant the virus that is currently sweeping the world.
+* Similarly, we use **ASU, our school, Angelo State University** interchangeably. They all mean the school that this project originates from.
+* **MTBF rate** is the mean time between failure, or the predicted elapsed time between inherent failures of a mechanical or electronic system, during normal system operation. It’s the sum of the lengths of the operational periods divided by the number of observed failures.
+* **CDC** is referring to the U.S Centers for Disease Control and Prevention.
+* **API** or application programming interface is a computing interface that defines interactions between multiple software intermediaries.
+* **CID** refers to the student ID. It's unique to each student at Angelo State University. 
