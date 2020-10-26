@@ -78,8 +78,8 @@
 * Submit Wellness Screening Quiz
 ![](https://user-images.githubusercontent.com/71451066/97128437-56e6a500-170a-11eb-9283-bfa1793210bc.PNG)
 #### Packaging
-* User will be asked to sign up to create their account when they first visit the web application.
-* There are many functions on the web applications that user can use such as About for website's information, seating charts in their classes, and testing information.
+* Users will be asked to sign up to create their account when they first visit the web application.
+* There are many functions on the web applications that users can use such as About for website's information, seating charts in their classes, and testing information.
 #### Legal
 * Constrain of the program in regard to the law
 * i.e: User privacy
@@ -95,7 +95,6 @@
 ![](https://user-images.githubusercontent.com/56277195/97127399-80ea9800-1707-11eb-9145-dd8b879536b2.png)
 #### Dynamic model
 ![](https://user-images.githubusercontent.com/56277195/97128024-4681fa80-1709-11eb-8e59-0a6ff02e21cf.png)
-* i.e: https://blackboard.angelo.edu/bbcswebdav/pid-2732347-dt-content-rid-26327148_2/courses/12040.202110/uml-state-chart-diagram-weather-station.jpg
 #### User interface—navigational paths and screen mock-ups
 ![](https://user-images.githubusercontent.com/71451066/97128960-b42f2600-170b-11eb-8d28-1de7472509db.png)
 ## Glossary
