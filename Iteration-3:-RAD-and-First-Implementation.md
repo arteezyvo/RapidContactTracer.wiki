@@ -75,7 +75,7 @@
 * i.e: student interacting, get an email from the system (that the system get reported from a student with symptom), so this student now get a notification to go to testing (after testing go stay quarantine till testing is done then the test is done and the system get the test result and if positive send notifications to all the near-by student, and repeat to all those nearby students if still positive)
 * i.e: look at infected student schedule, and look at the seating chart. This system has to talk to the registration system to get the seating chart (system interfacing with another system as a use case) 
 #### Use case model
-* put all those user case from scenarios into 1 picture 
+![](https://user-images.githubusercontent.com/56277195/97123404-b8eade80-16f9-11eb-8eb9-e326a06661e5.PNG)
 #### Object model
 * mostly domain object
 * i.e: student, professor, timer, seating chart, etc
