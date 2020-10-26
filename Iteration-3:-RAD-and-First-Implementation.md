@@ -60,10 +60,14 @@
 #### Supportability
 #### Implementation
 #### Interface
-* They aren't stand-alone
-* i.e: can include (interface with) database, filesystem
-* i.e: if this is open-source and would hook up with other systems
-* i.e: Twitter (closed interface), when using search (different interface), using that interface to pull up data of other people (called API)
+* Home
+![](https://user-images.githubusercontent.com/56277195/97123853-b4bfc080-16fb-11eb-8654-dab2b18fae16.PNG)
+* About
+![](https://user-images.githubusercontent.com/56277195/97123872-c7d29080-16fb-11eb-9562-41da6b6aa491.PNG)
+* Seating Charts
+![](https://user-images.githubusercontent.com/56277195/97123894-e3d63200-16fb-11eb-9277-a157680223f8.PNG)
+* Testing
+![](https://user-images.githubusercontent.com/56277195/97123905-f8b2c580-16fb-11eb-9c1f-a95eb8547f1a.PNG)
 #### Packaging
 #### Legal
 * Constrain of the program in regard to the law
