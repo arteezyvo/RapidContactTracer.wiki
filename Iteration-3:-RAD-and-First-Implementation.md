@@ -71,6 +71,12 @@
 ![](https://user-images.githubusercontent.com/56277195/97123894-e3d63200-16fb-11eb-9277-a157680223f8.PNG)
 * Testing
 ![](https://user-images.githubusercontent.com/56277195/97123905-f8b2c580-16fb-11eb-9c1f-a95eb8547f1a.PNG)
+* Log-in
+![](https://user-images.githubusercontent.com/71451066/97128433-564e0e80-170a-11eb-8620-68657ea38cdc.png)
+* Start Wellness Screening Quiz
+![](https://user-images.githubusercontent.com/71451066/97128435-56e6a500-170a-11eb-81a8-b833f3081fcc.png)
+* Submit Wellness Screening Quiz
+![](https://user-images.githubusercontent.com/71451066/97128437-56e6a500-170a-11eb-9283-bfa1793210bc.PNG)
 #### Packaging
 * User will be asked to sign up to create their account when they first visit the web application.
 * There are many functions on the web applications that user can use such as About for website's information, seating charts in their classes, and testing information.
