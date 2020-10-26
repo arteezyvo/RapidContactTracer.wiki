@@ -47,15 +47,42 @@
 * Put most of it in diagram format
 * What are the very basic part of the system (step by step)
 * User function (function can use it too)
+
+* A user shall be able to search the information (name, location, how to make appointments) for all testing centers in San Angelo. 
+* A user shall automatically receive a notification email of their risk if their seat were next to a positive case, enclosed with testing center information. The positive case’s identity shall be anonymous. 
+* A user shall be able to check if he had contact with any infected case on the web and see the seating charts of all the classes that he attends.
+* A user shall be able to log in and report daily health status: if he had symptoms or positive results of the covid-19 test, or if he just came back from another state.
+* A user shall be able to check his quarantine time(counting from 14 to 0) if he had entered that he came back from another state or country, or if he had the positive testing result.
+The system shall generate each day and send emails to a list of students who had positive test results, a list of students who were close to those infected students in that class, and a list of professors of those classes.
+
 ### Nonfunctional requirements
-* Put most of it in diagram format
+##### Product requirement:
+* All information and lists of students and email lists should be updated once every 24 hours. The website should be available 24/24. Downtime for maintenance should be informed in advance by mail. The website interface should be user-friendly. 
+##### Organizational requirement:
+* Each student shall authenticate themselves by their CID, username, and password; and professors are verified and identified by the information they input when they put the seating charts.
+##### External requirement:
+* The system shall keep the identity of all infected students and faculties anonymous. 
+* The system will ensure email security is provided and there are no affiliate links, malware, or phishing attempts in every email sent by the system.
 #### Usability
 * user expectation
 * How user friendly is the user interface
 * i.e: no need for prior training
 * Also include user experience (the flow of thing between page and page)
-* i.e when user switch between laptop and desktop the thing still work
+* i.e when user switch between laptop and desktop the thing still works
+
+##### Ease of use: 
+###### Goal: students and professors can use the program with no training. 
+* Requirements: There must be at least two videos to introduce how to use the website to students. The percentage of students who watched the video and made an error compared to the total users should be lower than 1/100.
+##### Speed and capacity:
+###### Goal: the webpage should be fast to load, the service for sending email should be reliable.
+* Requirements: load page speed should never exceed 5 seconds using ASU WIFI. The rate of failure to send the student’s information to the server should be lower than 1/1000. If such cases happen, a notification from the page should be delivered to the student immediately or an email should come later in the day. The server that sends emails should have a capacity of 2000 emails a day. 
 #### Reliability
+##### Goal: Deliver a reliable system with 2 checkups a month and minimal failure
+###### Requirements:
+* Mean time before failure: working hours /number of failures. Our website should be able to work  24 hours a day with errors up to 20 times a year. So, our MTBF rate should be 24*365/20 = 438.
+* Our server for sending emails only works for 8 hours a day, from Mon to Fri so that is 160 hours a month. With the same rate, the server may be down 20 times a year, so that is 1.66 times a month, each may take 3 hours to repair. The inspection time is approximately 5 hours every 2 weeks. In total, our availability for the server would be:
+160/(160+ 3*1.66 + 5*2) = 91.14%
+So, the probability of unavailability shall be 9.86%
 #### Performance
 * Software related
 * I.e: respond to the user in x second
