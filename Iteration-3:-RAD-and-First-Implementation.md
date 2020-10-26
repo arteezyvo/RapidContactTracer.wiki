@@ -107,7 +107,7 @@
 ###### Initial assumption: 
 * Student type(a): a student with a positive test result that has an internet connection on a laptop, pc, or mobile phone. He/she has logged on to our website. 
 * Student type(b): a healthy student that wants to stay healthy and keep the Ramfam safe. He/she has logged in to our website. 
-* Student type(c): A student that traveled from another state and had to self-quarantine 14 days, tested negative. 
+* Student type(c): a student that traveled from another state and had to self-quarantine 14 days, tested negative. 
 ###### Normal:
 * The professors fill in the seating charts at the beginning of the semester. The professor can update if there are any changes to the seating chart. Seating charts are available to view for students in his class.
 * The student filled in three questions. The server will send an email back to verify the test results or the plane ticket. The student confirms. Then the answers go to our server and our program works with the data. If they were in type (a) or (c), the quarantine time of 14 days will automatically start for them. If they were in type (a), our program would go through all the seating charts of every class that he/she took to find out who was close to him/her. Then, the program will send an email to notify the professors and send an email of testing information to these students to encourage them to test for the covid-19. 
