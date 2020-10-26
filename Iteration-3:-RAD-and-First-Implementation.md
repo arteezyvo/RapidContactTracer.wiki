@@ -13,6 +13,9 @@
 * The system would be used in Angelo State University to combat Covid-19 by reducing the time and manpower needed to determine the potential infected student within the school. Which would free up resources to be used in other important tasks. 
 * The more far-reaching effect of this system is that by combating Covid-19 in this school and reducing the number of infected patients out in the open, those infected patients won’t be able to spread the disease as effectively as before. Therefore reducing the number of cases that would have appeared in the county, state, and even country. 
 ### Objectives and success criteria of the project
+* The system is fully functional and complete its job which is to reduce the time and manpower needed to determine the potential infected student within the school. 
+* While the number of active cases of Covid-19 within our school is well below the national average at 23 per 10000 people, it’s still very high when comparing to a country like Japan, who is sitting at 7.64 cases per 10000 people. We wish to reduce that number by at least half so we set our goal to bring the school active cases down to 12 per 10000 people after the implementation of the system.
+* Not only that, our goal is to keep the website running 24/7 with an MTBF rate of at least 438, while our email system needs to run for 8 hours per day and should have a capacity of at least 2000 emails per day. The loading speed should also never exceed 5 seconds using the ASU Wifi system.
 ### Definitions, acronyms, and abbreviations
 * We use **Covid-19, coronavirus, covid** interchangeably. They all meant the virus that is currently sweeping the world.
 * Similarly, we use **ASU, our school, Angelo State University** interchangeably. They all mean the school that this project originates from.
@@ -28,6 +31,10 @@
 * Fiix. (2020). What is Mean Time Between Failure?: How to Calculate MTBF. Retrieved October 25, 2020, from https://www.fiixsoftware.com/mean-time-between-fail-maintenance/
 #### Definition of API
 * Freeman, J. (2019, August 08). What is an API? Application programming interfaces explained. Retrieved October 25, 2020, from https://www.infoworld.com/article/3269878/what-is-an-api-application-programming-interfaces-explained.html
+#### Rate of Covid-19
+* Angelo.edu. (2019, September 25). Angelo State Posts Record Fall Enrollment. Retrieved October 25, 2020, from https://www.angelo.edu/content/news/17350-angelo-state-posts-record-fall-enrollment
+* Angelo.edu. (n.d.). Reported Cases. Retrieved October 25, 2020, from https://www.angelo.edu/covid-19/reported-cases.php
+* Worldometers. (n.d.). Coronavirus Cases. Retrieved October 25, 2020, from https://www.worldometers.info/coronavirus/
 ## Current system
 * how things are right now (not meaning the current software), it's the current world system, like what software is currently being used in the world, etc
 * try and use diagram (to show the activity)
