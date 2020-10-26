@@ -68,7 +68,7 @@ The system shall generate each day and send emails to a list of students who had
 * How user friendly is the user interface
 * i.e: no need for prior training
 * Also include user experience (the flow of thing between page and page)
-* i.e when user switch between laptop and desktop the thing still works
+* i.e when the user switch between laptop and desktop the thing still works
 
 ##### Ease of use: 
 ###### Goal: students and professors can use the program with no training. 
@@ -80,13 +80,16 @@ The system shall generate each day and send emails to a list of students who had
 ##### Goal: Deliver a reliable system with 2 checkups a month and minimal failure
 ###### Requirements:
 * Mean time before failure: working hours /number of failures. Our website should be able to work  24 hours a day with errors up to 20 times a year. So, our MTBF rate should be 24*365/20 = 438.
-* Our server for sending emails only works for 8 hours a day, from Mon to Fri so that is 160 hours a month. With the same rate, the server may be down 20 times a year, so that is 1.66 times a month, each may take 3 hours to repair. The inspection time is approximately 5 hours every 2 weeks. In total, our availability for the server would be:
-160/(160+ 3*1.66 + 5*2) = 91.14%
-So, the probability of unavailability shall be 9.86%
+* Our server for sending emails only works for 8 hours a day, from Mon to Fri so that is 160 hours a month. With the same rate, the server may be down 20 times a year, so that is 1.66 times a month, each may take 3 hours to repair. The inspection time is approximately 5 hours every 2 weeks. In total, our availability for the server would be: 160/(160+ 3*1.66 + 5*2) = 91.14% . So, the probability of unavailability shall be 9.86%
 #### Performance
-* Software related
-* I.e: respond to the user in x second
+##### Goal: Take less than 5 seconds to load. 
+* Requirements: Time to load for the first contentful page shall be less than 3s. For recording responses and seating charts, it should take less than 5 seconds to save data. Measurements can be done using Google Pagespeed Insights
 #### Supportability
+##### Goal: low rundown time and low rate of time out pages. Customer service and IT supports should be available to help. If the server is out of order, quickly fix the program.
+###### Requirements: 
+* Write instructions to the IT helpdesk department to make sure they can help instruct students on how to use our program. 
+* Write a notification to the IT security department to let them know that even when our program is an automated email, we do not give out spams and we are working for a safer environment.
+* Prepare a backup service in case the main program of automated emailing had a problem to reduce downtime. Downtime to fix any error should not exceed 5 hours.
 #### Implementation
 * https://github.com/arteezyvo/RapidContactTracer.git
 #### Interface
@@ -116,6 +119,23 @@ So, the probability of unavailability shall be 9.86%
 * explain the actor interacting with the system
 * i.e: student interacting, get an email from the system (that the system get reported from a student with symptom), so this student now get a notification to go to testing (after testing go stay quarantine till testing is done then the test is done and the system get the test result and if positive send notifications to all the near-by student, and repeat to all those nearby students if still positive)
 * i.e: look at infected student schedule, and look at the seating chart. This system has to talk to the registration system to get the seating chart (system interfacing with another system as a use case) 
+
+* Minh is a student at ASU. One day, she tested covid-19 and the result was positive. She wanted to inform her classmates so that they could take the test but she did not have their contact information. Also, she doesn't want her identity to be known. She filled in the wellness screening and it took a record of it but the app could not track who her classmates were to warn them about the risk. She remembered that ASU has a contact tracer that has all the seating charts of her classes and it can notify her classmates without exposing her identity. She logged in on the contact tracing website on her mobile phone using her ASU email, filled in some questions. She received an email confirming her case and a countdown for her self-quarantine and some suggestions for testing centers for the next tests. Her professors would be informed so she did not need to write to all of them to notify about her absence. 
+##### Using Rapid contact tracer
+###### Initial assumption: 
+* A student with a positive test result that has an internet connection on a laptop, pc, or mobile phone. He/she has logged on to our website. 
+* A healthy student that wants to stay healthy and keep the Ramfam safe. He/she has logged in to our website. 
+* A student that traveled from another state and had to self-quarantine 14 days, tested negative. 
+###### Normal:
+* The professors fill in the seating charts at the beginning of the semester. The professor can update if there are any changes to the seating chart. Seating charts are available to view for students in his class.
+* The student filled in three questions. The server will send an email back to verify the test results or the plane ticket. The student confirms. Then the answers go to our server and our program works with the data. If they were in type (a) or (c), the quarantine time of 14 days will automatically start for them. If they were in type (a), our program would go through all the seating charts of every class that he/she took to find out who was close to him/her. Then, the program will send an email to notify the professors and send an email of testing information to these students to encourage them to test for the covid-19. 
+* The healthy student (b) can check if they are exposed to the risk or not (if they were sitting close to (a) or not) in his/her profile page without knowing who (a) is. The student (a) and (c) can check when her self-quarantine time will end on her profile page.
+###### What can go wrong:
+* The student accidentally entered the wrong answer. They will receive a confirmation email. In this step, they fixed their answer and the data was deleted from our server. 
+* The student entered the right answer but lost proof of the test result. 
+* One possible approach: They can call the testing center, request a number of confirmation, and email that number to us. The testing center will send us that matching number of confirmation. If what we receive from the student and the center matches, the server will process the data. 
+* The student had an internet connection problem. His/her answers are not recorded. Students can check in their profiles and resubmit the questions. 
+
 #### Use case model
 
 #### Object model
