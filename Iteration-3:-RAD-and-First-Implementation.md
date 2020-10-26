@@ -71,6 +71,8 @@
 * Testing
 ![](https://user-images.githubusercontent.com/56277195/97123905-f8b2c580-16fb-11eb-9c1f-a95eb8547f1a.PNG)
 #### Packaging
+* User will be asked to sign up to create their account when they first visit the web application.
+* There are many functions on the web applications that user can use such as About for website's information, seating charts in their classes, and testing information.
 #### Legal
 * Constrain of the program in regard to the law
 * i.e: User privacy
