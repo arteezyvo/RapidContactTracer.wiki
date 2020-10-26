@@ -88,8 +88,7 @@
 #### Object model
 ![](https://user-images.githubusercontent.com/56277195/97127399-80ea9800-1707-11eb-9145-dd8b879536b2.png)
 #### Dynamic model
-* basically who is talking to who and how this happened (how these objects interact with each other)
-* all these actions are code functions 
+![](https://user-images.githubusercontent.com/56277195/97128024-4681fa80-1709-11eb-8e59-0a6ff02e21cf.png)
 * i.e: https://blackboard.angelo.edu/bbcswebdav/pid-2732347-dt-content-rid-26327148_2/courses/12040.202110/uml-state-chart-diagram-weather-station.jpg
 #### User interface—navigational paths and screen mock-ups
 ![](https://user-images.githubusercontent.com/56277195/97123404-b8eade80-16f9-11eb-8eb9-e326a06661e5.PNG)
