@@ -3,10 +3,10 @@
 * Van Quoc Thinh Vo
 * Minh Huynh 
 * Nam Bui
-## Introduction
-### Purpose of the system
-* With Covid-19 on the rise again throughout the country, its effects are visible even in our school Angelo State University. Currently, combating Covid-19 is very time-consuming and full of potential human errors, with people manually checking seating charts and emailing nearby students. The processes shave away too much precious time, especially when dealing with a contagious disease such as Covid-19. As such, we develop Rapid Contact Tracer, an automatic system with its main function is to trace who has been in contact with potentially infected students. Its main purpose is to drastically reduce the time and manpower needed to determine the potential infected student within the school.
-* Rapid Contact Tracer would also allow students to safely do the test needed to determine if they have Covid-19 without needing to physically come to the test center and risk transmitting/getting the disease. Not only that, Rapid Contact Tracer would provide tools for professors to have a clearer view of the coronavirus situation in their classrooms. 
+## System Design Document (SDD)
+### 1. Introduction
+* >i. Purpose of the system
+* >ii.Design goals 
 ### Scope of the system
 * The system would first and foremost affect the students. It gives them a safe way to notify people of their current state while also allowing them to register for the testing remotely, reducing their chance to spread/get the disease. 
 * The system would also affect professors by making their lives easier than before. With Rapid Contact Tracer, they can tell exactly how many students in their class are currently in quarantine, how many are in class, and the expected date on which the quarantined students return to class. 
