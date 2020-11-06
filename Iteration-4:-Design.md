@@ -21,4 +21,6 @@
 ### Boundary conditions
 ## Subsystem services
 ### Glossary
+## Appendix. Project Plan
+* Project tasks (product backlog) and time needed to implement with a deadline (make this a chart + bulletin)
 ## _Reference._
