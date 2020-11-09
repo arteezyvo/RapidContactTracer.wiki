@@ -67,3 +67,4 @@
 ![](https://user-images.githubusercontent.com/71451066/98494947-bca35880-2203-11eb-962a-5e6919abe7df.png)
 ## _Reference._
 * SDD explanations. https://www.cs.fsu.edu/~lacher/courses/COP3331/sdd.html
+* Securing SMTP email traffic: https://www.itprotoday.com/email-and-calendaring/securing-smtp-email-traffic
