@@ -22,5 +22,5 @@
 ## Subsystem services
 ### Glossary
 ## Appendix. Project Plan
-* Project tasks (product backlog) and time needed to implement with a deadline (make this a chart + bulletin)
+![](https://user-images.githubusercontent.com/71451066/98494251-215db380-2202-11eb-9413-879108a0a0e3.png)
 ## _Reference._
