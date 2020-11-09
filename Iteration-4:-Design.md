@@ -31,7 +31,7 @@
 ### Overview
 * Currently in the school, tracing students potentially infected Covid-19 is all being done manually. From getting the information from Wellness Screening to checking with the seating charts to emailing close by students, it's all manual work that someone needs to do. Rapid Contact Tracer will automate all of that. This will free up resources to be put elsewhere while also save on precious time that could mean the difference between 1 new case and 10 new cases.
 ## Current software architecture
-* Currently, we have built the UI of our Rapid Contact Tracer web application. The links to the pages such as Home, Seating Chart, and Testing have worked well. We have also been able to create sign in and sign up pop-up for users when they access the page. The home and testing page are basically done. However, we are still working on the seating page. We only build a demo for the seating chart for now. We also have created a model for seating chart so that when the professors input the information, we will get the first name, last name, ID, and email. Finally, we still work on syncing the information we collected to a database through NoSQL.
+* Currently, we have built the UI of our Rapid Contact Tracer web application. The links to the pages such as Home, Seating Chart, and Testing have worked well. We have also been able to create a sign in and sign up a pop-up for users when they access the page. The home and testing page are basically done. However, we are still working on the seating page. We only build a demo for the seating chart for now. We also have created a model for seating chart so that when the professors input the information, we will get the first name, last name, ID, and email. Finally, we still work on syncing the information we collected to a database through NoSQL.
 ## Proposed software architecture
 ### Overview
 * Our system will automatically track potentially infected students. This will drastically reduce the time and manpower needed to determine the potential infected student within the school. This will free up resources to be put elsewhere while also save on precious time that could mean the difference between 1 new case and 10 new cases. Rapid Contact Tracer would also allow students to safely do the test needed to determine if they have Covid-19 without needing to physically come to the test center and risk transmitting/getting the disease. Not only that, Rapid Contact Tracer would provide tools for professors to have a clearer view of the coronavirus situation in their classrooms.
@@ -40,21 +40,21 @@
 ### Persistent data management
 ![](https://user-images.githubusercontent.com/56277195/98501957-bb335980-221e-11eb-8fc1-b691e28def60.png)
 ### Access control and security
-### Access control
+#### Access control
 * Only professors have access control to make changes in the seating charts. Professors also have access to view their students’ quarantine time. They verify using their ASU emails.
-* Students only have access to wellness quiz. Students have permission to view only the screening chart and quarantine time. Students can log in using ASU their emails. 
-* Configuration management makes sure that all developers and developers only have access to the project code, documents and testing. They will be informed when some changes are made, for example: maintenance notification or any problem that needs to be fixed. 
-### Security
+* Students only have access to a wellness quiz. Students have permission to view only the screening chart and quarantine time. Students can log in using ASU for their emails. 
+* Configuration management makes sure that all developers and developers only have access to the project code, documents, and testing. They will be informed when some changes are made, for example, maintenance notification or any problem that needs to be fixed. 
+#### Security
 * Our email sender is built using SMTP protocol (Simple mail transfer protocol). It is part of the application layer of the TCP/IP protocol. Because it only delivers text, we also used MIME (Multipurpose Internet Mail Extensions) to handle fonts, links attachments. MIME encodes all non-text into texts, and SMTP helps it to transfer data. 
 * In order to enhance security, we use SSL (secure socket layer) for SMTP connections. We called STARTTLS, which lets an SMTP client and server negotiate the use of Transport Layer Security (TLS) for an SMTP connection. “Each end of the connection can choose to authenticate the other, or the TLS connection can be used purely for privacy”. There are several benefits to this:
-        1. It does not interfere with other servers and clients. If the client does not  have STARTTLS, SMTP still works for them.
+        1. It does not interfere with other servers and clients. If the client does not have STARTTLS, SMTP still works for them.
         2. It provides automatic security if your user enables SSL/TLS in their email client.
         3. It protects the email header. 
 ### Global software control
-* When professor inputs seating chart information, the software will collect the students' name, ID, and email. Those information will be synced with database through NoSQL.
-* When a student is identified positive, the software will identify the student's information and people who are near by. Those information will be put in a list by NoSQL and our email program will send email to people in the list using their information from the database.
+* When the professor inputs seating chart information, the software will collect the students' name, ID, and email. That information will be synced with the database through NoSQL.
+* When a student is identified positive, the software will identify the student's information and people who are nearby. That information will be put in a list by NoSQL and our email program will send emails to people in the list using their information from the database.
 ### Boundary conditions
-* As we have not been able to sync with database through NoSQL, the information will be lost when the web application is shutdown.
+* As we have not been able to sync with the database through NoSQL, the information will be lost when the web application is shutdown.
 ## Subsystem services
 ### Glossary
 * We use **Covid-19, coronavirus, covid** interchangeably. They all meant the virus that is currently sweeping the world.
