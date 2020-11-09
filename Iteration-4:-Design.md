@@ -9,6 +9,14 @@
 * Rapid Contact Tracer would also allow students to safely do the test needed to determine if they have Covid-19 without needing to physically come to the test center and risk transmitting/getting the disease. Not only that, Rapid Contact Tracer would provide tools for professors to have a clearer view of the coronavirus situation in their classrooms.
 ### Design goals
 * We wish for Rapid Contract Tracer to be usable to students and professors with no prior training. As such, the interface must be intuitive and easy to understand.
+* The webpage should be fast to load, the service for sending email should be reliable: Load page speed should never exceed 5 seconds using ASU WIFI. The rate of failure to send the student’s information to the server should be lower than 1/1000. If such cases happen, a notification from the page should be delivered to the student immediately or an email should come later in the day. The server that sends emails should have a capacity of 2000 emails a day.
+* Take less than 5 seconds to load: Time to load for the first contentful page shall be less than 3s. For recording responses and seating charts, it should take less than 5 seconds to save data. Measurements can be done using Google Pagespeed Insights.
+* A user shall be able to search the information (name, location, how to make appointments) for all testing centers in San Angelo. 
+* A user shall automatically receive a notification email of their risk if their seat were next to a positive case, enclosed with testing center information. The positive case’s identity shall be anonymous. 
+* A user shall be able to check if he had contact with any infected case on the web and see the seating charts of all the classes that he attends.
+* A user shall be able to log in and report daily health status: if he had symptoms or positive results of the covid-19 test, or if he just came back from another state.
+* A user shall be able to check his quarantine time(counting from 14 to 0) if he had entered that he came back from another state or country, or if he had the positive testing result.
+* The system shall generate each day and send emails to a list of students who had positive test results, a list of students who were close to those infected students in that class, and a list of professors of those classes.
 ### Definitions, acronyms, and abbreviations
 * We use **Covid-19, coronavirus, covid** interchangeably. They all meant the virus that is currently sweeping the world.
 * Similarly, we use **ASU, our school, Angelo State University** interchangeably. They all mean the school that this project originates from.
