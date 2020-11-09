@@ -9,6 +9,13 @@
 * Rapid Contact Tracer would also allow students to safely do the test needed to determine if they have Covid-19 without needing to physically come to the test center and risk transmitting/getting the disease. Not only that, Rapid Contact Tracer would provide tools for professors to have a clearer view of the coronavirus situation in their classrooms.
 ### Design goals
 * We wish for Rapid Contract Tracer to be usable to students and professors with no prior training. As such, the interface must be intuitive and easy to understand.
+### Definitions, acronyms, and abbreviations
+* We use **Covid-19, coronavirus, covid** interchangeably. They all meant the virus that is currently sweeping the world.
+* Similarly, we use **ASU, our school, Angelo State University** interchangeably. They all mean the school that this project originates from.
+* **MTBF rate** is the mean time between failure, or the predicted elapsed time between inherent failures of a mechanical or electronic system, during normal system operation. It’s the sum of the lengths of the operational periods divided by the number of observed failures.
+* **CDC** is referring to the U.S Centers for Disease Control and Prevention.
+* **API** or application programming interface is a computing interface that defines interactions between multiple software intermediaries.
+* **CID** refers to the student ID. It's unique to each student at Angelo State University. 
 ### References
 #### We use data from the CDC to weight between the symptoms in our Wellness Screening Quiz.
 * CDC. (2020, May 13). Symptoms of Coronavirus. Retrieved October 25, 2020, from https://www.cdc.gov/coronavirus/2019-ncov/symptoms-testing/symptoms.html
