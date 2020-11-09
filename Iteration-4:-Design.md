@@ -28,6 +28,8 @@
 * Angelo.edu. (2019, September 25). Angelo State Posts Record Fall Enrollment. Retrieved October 25, 2020, from https://www.angelo.edu/content/news/17350-angelo-state-posts-record-fall-enrollment
 * Angelo.edu. (n.d.). Reported Cases. Retrieved October 25, 2020, from https://www.angelo.edu/covid-19/reported-cases.php
 * Worldometers. (n.d.). Coronavirus Cases. Retrieved October 25, 2020, from https://www.worldometers.info/coronavirus/
+#### Securing SMTP email traffic 
+23, P. (2019, January 22). Securing SMTP Email Traffic. Retrieved November 08, 2020, from https://www.itprotoday.com/email-and-calendaring/securing-smtp-email-traffic
 ### Overview
 * Currently in the school, tracing students potentially infected Covid-19 is all being done manually. From getting the information from Wellness Screening to checking with the seating charts to emailing close by students, it's all manual work that someone needs to do. Rapid Contact Tracer will automate all of that. This will free up resources to be put elsewhere while also save on precious time that could mean the difference between 1 new case and 10 new cases.
 ## Current software architecture
@@ -36,6 +38,7 @@
 ### Overview
 * Our system will automatically track potentially infected students. This will drastically reduce the time and manpower needed to determine the potential infected student within the school. This will free up resources to be put elsewhere while also save on precious time that could mean the difference between 1 new case and 10 new cases. Rapid Contact Tracer would also allow students to safely do the test needed to determine if they have Covid-19 without needing to physically come to the test center and risk transmitting/getting the disease. Not only that, Rapid Contact Tracer would provide tools for professors to have a clearer view of the coronavirus situation in their classrooms.
 ### Subsystem decomposition
+![](https://user-images.githubusercontent.com/71451066/98511335-2898b780-222a-11eb-82d0-bd430fd5778c.PNG)
 ### Hardware/software mapping
 ### Persistent data management
 ![](https://user-images.githubusercontent.com/56277195/98501957-bb335980-221e-11eb-8fc1-b691e28def60.png)
@@ -56,6 +59,7 @@
 ### Boundary conditions
 * As we have not been able to sync with the database through NoSQL, the information will be lost when the web application is shutdown.
 ## Subsystem services
+![](https://user-images.githubusercontent.com/71451066/98511286-1dde2280-222a-11eb-9849-4e1c73921a6f.png)
 ### Glossary
 * We use **Covid-19, coronavirus, covid** interchangeably. They all meant the virus that is currently sweeping the world.
 * Similarly, we use **ASU, our school, Angelo State University** interchangeably. They all mean the school that this project originates from.
@@ -67,4 +71,3 @@
 ![](https://user-images.githubusercontent.com/71451066/98494947-bca35880-2203-11eb-962a-5e6919abe7df.png)
 ## _Reference._
 * SDD explanations. https://www.cs.fsu.edu/~lacher/courses/COP3331/sdd.html
-* Securing SMTP email traffic: https://www.itprotoday.com/email-and-calendaring/securing-smtp-email-traffic
