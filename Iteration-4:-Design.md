@@ -40,6 +40,16 @@
 ### Persistent data management
 ![](https://user-images.githubusercontent.com/56277195/98501957-bb335980-221e-11eb-8fc1-b691e28def60.png)
 ### Access control and security
+* **Access control**
+* Only professors have access control to make changes in the seating charts. Professors also have access to view their students’ quarantine time. They verify using their ASU emails.
+* Students only have access to wellness quiz. Students have permission to view only the screening chart and quarantine time. Students can log in using ASU their emails. 
+* Configuration management makes sure that all developers and developers only have access to the project code, documents and testing. They will be informed when some changes are made, for example: maintenance notification or any problem that needs to be fixed. 
+* **Security**
+* Our email sender is built using SMTP protocol (Simple mail transfer protocol). It is part of the application layer of the TCP/IP protocol. Because it only delivers text, we also used MIME (Multipurpose Internet Mail Extensions) to handle fonts, links attachments. MIME encodes all non-text into texts, and SMTP helps it to transfer data. 
+* In order to enhance security, we use SSL (secure socket layer) for SMTP connections. We called STARTTLS, which lets an SMTP client and server negotiate the use of Transport Layer Security (TLS) for an SMTP connection. “Each end of the connection can choose to authenticate the other, or the TLS connection can be used purely for privacy”. There are several benefits to this:
+1. It does not interfere with other servers and clients. If the client does not  have STARTTLS, SMTP still works for them.
+1. It provides automatic security if your user enables SSL/TLS in their email client.
+1. It protects the email header. 
 ### Global software control
 * When professor inputs seating chart information, the software will collect the students' name, ID, and email. Those information will be synced with database through NoSQL.
 * When a student is identified positive, the software will identify the student's information and people who are near by. Those information will be put in a list by NoSQL and our email program will send email to people in the list using their information from the database.
