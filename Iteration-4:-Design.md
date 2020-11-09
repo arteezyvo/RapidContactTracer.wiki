@@ -24,6 +24,12 @@
 * **CDC** is referring to the U.S Centers for Disease Control and Prevention.
 * **API** or application programming interface is a computing interface that defines interactions between multiple software intermediaries.
 * **CID** refers to the student ID. It's unique to each student at Angelo State University. 
+* **NoSQL** refers to our databases. NoSQL databases (aka "not only SQL") are nontabular and store data differently than relational tables. NoSQL databases come in a variety of types based on their data model. The main types are document, key-value, wide-column, and graph. They provide flexible schemas and scale easily with large amounts of data and high user loads.
+* **SMTP** refers to Simple Mail Transfer Protocol, **MIME** refers to Multipurpose Internet Mail Extensions. MIME encodes all non-text into texts, and SMTP helps it to transfer data. 
+* **TCP/IP** protocol in the network layer.
+* **SSL** secure socket layer for SMTP.
+* **TLS** transport layer security.
+* **STARTTLS** utilizes SSL in TLS to increase security.    
 ### References
 #### We use data from the CDC to weight between the symptoms in our Wellness Screening Quiz.
 * CDC. (2020, May 13). Symptoms of Coronavirus. Retrieved October 25, 2020, from https://www.cdc.gov/coronavirus/2019-ncov/symptoms-testing/symptoms.html
@@ -41,7 +47,7 @@
 ### Overview
 * Currently in the school, tracing students potentially infected Covid-19 is all being done manually. From getting the information from Wellness Screening to checking with the seating charts to emailing close by students, it's all manual work that someone needs to do. Rapid Contact Tracer will automate all of that. This will free up resources to be put elsewhere while also save on precious time that could mean the difference between 1 new case and 10 new cases.
 ## Current software architecture
-* Currently, we have built the UI of our Rapid Contact Tracer web application. The links to the pages such as Home, Seating Chart, and Testing have worked well. We have also been able to create a sign in and sign up a pop-up for users when they access the page. The home and testing page are basically done. However, we are still working on the seating page. We only build a demo for the seating chart for now. We also have created a model for seating chart so that when the professors input the information, we will get the first name, last name, ID, and email. Finally, we still work on syncing the information we collected to a database through NoSQL.
+* Currently, we have built the UI of our Rapid Contact Tracer web application. The links to the pages such as Home, Seating Chart, and Testing have worked well. We have also been able to create a sign in and sign up a pop-up for users when they access the page. The home and testing page is basically done. However, we are still working on the seating page. We only build a demo for the seating chart for now. We also have created a model for the seating chart so that when the professors input the information, we will get the first name, last name, ID, and email. Finally, we still work on syncing the information we collected to a database through NoSQL.
 ## Proposed software architecture
 ### Overview
 * Our system will automatically track potentially infected students. This will drastically reduce the time and manpower needed to determine the potential infected student within the school. This will free up resources to be put elsewhere while also save on precious time that could mean the difference between 1 new case and 10 new cases. Rapid Contact Tracer would also allow students to safely do the test needed to determine if they have Covid-19 without needing to physically come to the test center and risk transmitting/getting the disease. Not only that, Rapid Contact Tracer would provide tools for professors to have a clearer view of the coronavirus situation in their classrooms.
@@ -69,12 +75,18 @@
 ## Subsystem services
 ![](https://user-images.githubusercontent.com/71451066/98511286-1dde2280-222a-11eb-9849-4e1c73921a6f.png)
 ### Glossary
-* We use **Covid-19, coronavirus, covid** interchangeably. They all meant the virus that is currently sweeping the world.
-* Similarly, we use **ASU, our school, Angelo State University** interchangeably. They all mean the school that this project originates from.
+* **Covid-19, coronavirus, covid** are used interchangeably. They all meant the virus that is currently sweeping the world.
+* **ASU, our school, Angelo State University** are used interchangeably. They all mean the school that this project originates from.
 * **MTBF rate** is the mean time between failure, or the predicted elapsed time between inherent failures of a mechanical or electronic system, during normal system operation. It’s the sum of the lengths of the operational periods divided by the number of observed failures.
 * **CDC** is referring to the U.S Centers for Disease Control and Prevention.
 * **API** or application programming interface is a computing interface that defines interactions between multiple software intermediaries.
 * **CID** refers to the student ID. It's unique to each student at Angelo State University. 
+* **NoSQL** refers to our databases. NoSQL databases (aka "not only SQL") are nontabular and store data differently than relational tables. NoSQL databases come in a variety of types based on their data model. The main types are document, key-value, wide-column, and graph. They provide flexible schemas and scale easily with large amounts of data and high user loads.
+* **SMTP** refers to Simple Mail Transfer Protocol, **MIME** refers to Multipurpose Internet Mail Extensions. MIME encodes all non-text into texts, and SMTP helps it to transfer data. 
+* **TCP/IP** protocol in the network layer.
+* **SSL** secure socket layer for SMTP.
+* **TLS** transport layer security.
+* **STARTTLS** utilizes SSL in TLS to increase security.
 ## Appendix. Project Plan
 ![](https://user-images.githubusercontent.com/71451066/98494947-bca35880-2203-11eb-962a-5e6919abe7df.png)
 ## _Reference._
