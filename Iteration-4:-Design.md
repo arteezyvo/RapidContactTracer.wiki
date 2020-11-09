@@ -54,6 +54,7 @@
 ### Subsystem decomposition
 ![](https://user-images.githubusercontent.com/71451066/98511335-2898b780-222a-11eb-82d0-bd430fd5778c.PNG)
 ### Hardware/software mapping
+![](https://user-images.githubusercontent.com/71451066/98512921-af4e9400-222c-11eb-94f8-cf501d98e816.png)
 ### Persistent data management
 ![](https://user-images.githubusercontent.com/56277195/98501957-bb335980-221e-11eb-8fc1-b691e28def60.png)
 ### Access control and security
