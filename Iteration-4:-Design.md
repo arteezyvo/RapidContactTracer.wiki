@@ -34,6 +34,7 @@
 * Currently, we have built the UI of our Rapid Contact Tracer web application. The links to the pages such as Home, Seating Chart, and Testing have worked well. We have also been able to create sign in and sign up pop-up for users when they access the page. The home and testing page are basically done. However, we are still working on the seating page. We only build a demo for the seating chart for now. We also have created a model for seating chart so that when the professors input the information, we will get the first name, last name, ID, and email. Finally, we still work on syncing the information we collected to a database through NoSQL.
 ## Proposed software architecture
 ### Overview
+* Our system will automatically track potentially infected students. This will drastically reduce the time and manpower needed to determine the potential infected student within the school. This will free up resources to be put elsewhere while also save on precious time that could mean the difference between 1 new case and 10 new cases. Rapid Contact Tracer would also allow students to safely do the test needed to determine if they have Covid-19 without needing to physically come to the test center and risk transmitting/getting the disease. Not only that, Rapid Contact Tracer would provide tools for professors to have a clearer view of the coronavirus situation in their classrooms.
 ### Subsystem decomposition
 ### Hardware/software mapping
 ### Persistent data management
