@@ -38,6 +38,7 @@
 ### Subsystem decomposition
 ### Hardware/software mapping
 ### Persistent data management
+![](https://user-images.githubusercontent.com/56277195/98501957-bb335980-221e-11eb-8fc1-b691e28def60.png)
 ### Access control and security
 ### Global software control
 ### Boundary conditions
