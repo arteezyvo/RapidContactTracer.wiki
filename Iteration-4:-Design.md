@@ -41,7 +41,10 @@
 ![](https://user-images.githubusercontent.com/56277195/98501957-bb335980-221e-11eb-8fc1-b691e28def60.png)
 ### Access control and security
 ### Global software control
+* When professor inputs seating chart information, the software will collect the students' name, ID, and email. Those information will be synced with database through NoSQL.
+* When a student is identified positive, the software will identify the student's information and people who are near by. Those information will be put in a list by NoSQL and our email program will send email to people in the list using their information from the database.
 ### Boundary conditions
+* As we have not been able to sync with database through NoSQL, the information will be lost when the web application is shutdown.
 ## Subsystem services
 ### Glossary
 * We use **Covid-19, coronavirus, covid** interchangeably. They all meant the virus that is currently sweeping the world.
