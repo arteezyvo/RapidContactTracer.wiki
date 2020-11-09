@@ -41,6 +41,12 @@
 ### Boundary conditions
 ## Subsystem services
 ### Glossary
+* We use **Covid-19, coronavirus, covid** interchangeably. They all meant the virus that is currently sweeping the world.
+* Similarly, we use **ASU, our school, Angelo State University** interchangeably. They all mean the school that this project originates from.
+* **MTBF rate** is the mean time between failure, or the predicted elapsed time between inherent failures of a mechanical or electronic system, during normal system operation. It’s the sum of the lengths of the operational periods divided by the number of observed failures.
+* **CDC** is referring to the U.S Centers for Disease Control and Prevention.
+* **API** or application programming interface is a computing interface that defines interactions between multiple software intermediaries.
+* **CID** refers to the student ID. It's unique to each student at Angelo State University. 
 ## Appendix. Project Plan
 ![](https://user-images.githubusercontent.com/71451066/98494947-bca35880-2203-11eb-962a-5e6919abe7df.png)
 ## _Reference._
