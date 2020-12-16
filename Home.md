@@ -7,7 +7,7 @@
 
 ## [RAD](https://github.com/arteezyvo/RapidContactTracer/wiki/Iteration-3:-RAD-and-First-Implementation)
 
-## [SDD](https://github.com/arteezyvo/RapidContactTracer/wiki/Iteration-4:-Design)
+## [RDD](https://github.com/arteezyvo/RapidContactTracer/wiki/Iteration-4:-Design)
 
 ## [Installation](https://github.com/arteezyvo/RapidContactTracer/wiki/Installation) 
 
