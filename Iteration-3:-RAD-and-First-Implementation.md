@@ -82,7 +82,9 @@
 * About
 ![](https://user-images.githubusercontent.com/56277195/97123872-c7d29080-16fb-11eb-9562-41da6b6aa491.PNG)
 * Seating Charts
-![](https://user-images.githubusercontent.com/56277195/97123894-e3d63200-16fb-11eb-9277-a157680223f8.PNG)
+![](https://user-images.githubusercontent.com/71451066/102348571-b6716c00-3f67-11eb-85f4-6fc6cc5b0323.PNG)
+![](https://user-images.githubusercontent.com/71451066/102348572-b6716c00-3f67-11eb-9ad0-125ad8d6dc67.PNG)
+![](https://user-images.githubusercontent.com/71451066/102358139-c774aa00-3f74-11eb-92e1-1cb5dd6d90a6.PNG)
 * Testing
 ![](https://user-images.githubusercontent.com/56277195/97123905-f8b2c580-16fb-11eb-9c1f-a95eb8547f1a.PNG)
 * Log-in
