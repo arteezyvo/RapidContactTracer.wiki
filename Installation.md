@@ -20,8 +20,10 @@
 * Start off by downloading the code from GitHub.
 * Go down the main folder to find RapidContactTracer.sln and run it using Visual Studio 2019. It is recommended to have at least the ASP.NET and the .NET Desktop development installed.
 * Double click the HomeController.cs in the dropdown menu.
+
 ![](https://user-images.githubusercontent.com/71451066/102348579-b7a29900-3f67-11eb-9f41-6ab130cffcfd.PNG)
 * Run it through Web-browser of your choice.
+
 ![](https://user-images.githubusercontent.com/71451066/102348587-b8d3c600-3f67-11eb-8515-b1e25ed9c47b.PNG)
 * If your screen looks like this, you are done and ready to make your account.
 ![](https://user-images.githubusercontent.com/71451066/102348564-b5403f00-3f67-11eb-8e14-0cc4dba1ad9b.PNG)
