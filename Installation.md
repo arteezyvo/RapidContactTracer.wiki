@@ -33,5 +33,5 @@
 ![](https://user-images.githubusercontent.com/71451066/102348584-b83b2f80-3f67-11eb-91af-b9ecaa8c9792.PNG)
 * Type in Update-Package Microsoft.CodeDom.Providers.DotNetCompilerPlatform -r and press Enter.
 ![](https://user-images.githubusercontent.com/71451066/102348585-b83b2f80-3f67-11eb-9693-c465e61a0346.PNG)
-* Try to open it in a browser, it should work now. 
+* Try to open it in again, it should work now. 
 
