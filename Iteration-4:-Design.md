@@ -59,8 +59,7 @@
 ![](https://user-images.githubusercontent.com/56277195/98501957-bb335980-221e-11eb-8fc1-b691e28def60.png)
 ### Access control and security
 #### Access control
-* Only professors have access control to make changes in the seating charts. Professors also have access to view their students’ quarantine time. They verify using their ASU emails.
-* Students only have access to a wellness quiz. Students have permission to view only the screening chart and quarantine time. Students can log in using ASU for their emails. 
+* We could not separate professors and students so everyone will have access to everything. 
 * Configuration management makes sure that all developers and developers only have access to the project code, documents, and testing. They will be informed when some changes are made, for example, maintenance notification or any problem that needs to be fixed. 
 #### Security
 * Our email sender is built using SMTP protocol (Simple mail transfer protocol). It is part of the application layer of the TCP/IP protocol. Because it only delivers text, we also used MIME (Multipurpose Internet Mail Extensions) to handle fonts, links attachments. MIME encodes all non-text into texts, and SMTP helps it to transfer data. 
@@ -69,10 +68,10 @@
         2. It provides automatic security if your user enables SSL/TLS in their email client.
         3. It protects the email header. 
 ### Global software control
-* When the professor inputs seating chart information, the software will collect the students' name, ID, and email. That information will be synced with the database through NoSQL.
-* When a student is identified positive, the software will identify the student's information and people who are nearby. That information will be put in a list by NoSQL and our email program will send emails to people in the list using their information from the database.
+* When the professor inputs seating chart information, the software will collect the students' name, ID, and email. That information will be synced with the database through the database.
+* When a student is identified positive, the software will identify the student's information and people who are nearby. That information will be put in a list by the database and our email program will send emails to people in the list using their information from the database.
 ### Boundary conditions
-* As we have not been able to sync with the database through NoSQL, the information will be lost when the web application is shutdown.
+* Information is saved in the database after each uses.
 ## Subsystem services
 ![](https://user-images.githubusercontent.com/71451066/98511286-1dde2280-222a-11eb-9849-4e1c73921a6f.png)
 ### Glossary
