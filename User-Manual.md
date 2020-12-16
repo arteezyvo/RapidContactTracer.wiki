@@ -3,7 +3,7 @@
 * This screen is the first thing the user will see.
 
 ![](https://user-images.githubusercontent.com/71451066/102348564-b5403f00-3f67-11eb-8e14-0cc4dba1ad9b.PNG)
-* The user can see the Sign Up button below that would bring them to this screen to create their account. 
+* The user can see the Sign Up button below that would bring them to this screen to create their accounts. 
 
 ![](https://user-images.githubusercontent.com/71451066/102348565-b5d8d580-3f67-11eb-92e3-eb94ec7bef60.PNG)
 * After registering and logging in the user will be directed to the home screen where they can press any of the 3 options: Seating chart, Testing, and Screening Test.
