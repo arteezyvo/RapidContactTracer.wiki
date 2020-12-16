@@ -15,6 +15,7 @@
 * Database: Keep all the data like email, password, and keeping track of which student is infected and more.
 * Seating chart: Visualize the classroom that also acts as an attendance check.
 * Email: Email system that sends notifications to professors, and students alike.
+
 ![](https://user-images.githubusercontent.com/71451066/102349584-2fbd8e80-3f69-11eb-8dc4-d74b923f3885.PNG)
 ## Installation Instructions 
 * Start off by downloading the code from GitHub.
@@ -26,12 +27,16 @@
 
 ![](https://user-images.githubusercontent.com/71451066/102348587-b8d3c600-3f67-11eb-8515-b1e25ed9c47b.PNG)
 * If your screen looks like this, you are done and ready to make your account.
+
 ![](https://user-images.githubusercontent.com/71451066/102348564-b5403f00-3f67-11eb-8e14-0cc4dba1ad9b.PNG)
 * If your screen looks like this and is giving you an error follow the steps below.
+
 ![](https://user-images.githubusercontent.com/71451066/102348581-b83b2f80-3f67-11eb-8fe5-d0488527913e.png)
 * Go to Package Manager Console from Tools
+
 ![](https://user-images.githubusercontent.com/71451066/102348584-b83b2f80-3f67-11eb-91af-b9ecaa8c9792.PNG)
 * Type in Update-Package Microsoft.CodeDom.Providers.DotNetCompilerPlatform -r and press Enter.
+
 ![](https://user-images.githubusercontent.com/71451066/102348585-b83b2f80-3f67-11eb-9693-c465e61a0346.PNG)
 * Try to open it in again, it should work now. 
 
