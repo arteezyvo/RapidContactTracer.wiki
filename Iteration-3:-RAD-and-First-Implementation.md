@@ -86,11 +86,13 @@
 * Testing
 ![](https://user-images.githubusercontent.com/56277195/97123905-f8b2c580-16fb-11eb-9c1f-a95eb8547f1a.PNG)
 * Log-in
-![](https://user-images.githubusercontent.com/71451066/97128433-564e0e80-170a-11eb-8620-68657ea38cdc.png)
-* Start Wellness Screening Quiz
-![](https://user-images.githubusercontent.com/71451066/97128552-a927c600-170a-11eb-884e-0e5405c03566.png)
-* Submit Wellness Screening Quiz
-![](https://user-images.githubusercontent.com/71451066/97128437-56e6a500-170a-11eb-9283-bfa1793210bc.PNG)
+![](https://user-images.githubusercontent.com/71451066/102348564-b5403f00-3f67-11eb-8e14-0cc4dba1ad9b.PNG)
+* Sign-up
+![](https://user-images.githubusercontent.com/71451066/102348565-b5d8d580-3f67-11eb-92e3-eb94ec7bef60.PNG)
+* Wellness Screening Quiz
+![](https://user-images.githubusercontent.com/71451066/102348574-b70a0280-3f67-11eb-8cf7-ec3a34e32ee4.PNG)
+![](https://user-images.githubusercontent.com/71451066/102348576-b7a29900-3f67-11eb-8d6d-9a3b6c20f500.PNG)
+![](https://user-images.githubusercontent.com/71451066/102348578-b7a29900-3f67-11eb-9222-eddb365291be.PNG)
 #### Packaging
 * Users will be asked to sign up to create their account when they first visit the web application.
 * There are many functions on the web applications that users can use such as About for website information, seating charts in their classes, and testing information.
