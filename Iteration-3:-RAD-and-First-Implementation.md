@@ -44,23 +44,19 @@
 * Our system will automatically track potentially infected students. This will drastically reduce the time and manpower needed to determine the potential infected student within the school. This will free up resources to be put elsewhere while also save on precious time that could mean the difference between 1 new case and 10 new cases. Rapid Contact Tracer would also allow students to safely do the test needed to determine if they have Covid-19 without needing to physically come to the test center and risk transmitting/getting the disease. Not only that, Rapid Contact Tracer would provide tools for professors to have a clearer view of the coronavirus situation in their classrooms. 
 ### Functional requirements
 * A user shall be able to search the information (name, location, how to make appointments) for all testing centers in San Angelo. 
-* A user shall automatically receive a notification email of their risk if their seat were next to a positive case, enclosed with testing center information. The positive case’s identity shall be anonymous. 
-* A user shall be able to check if he had contact with any infected case on the web and see the seating charts of all the classes that he attends.
+* A user shall receive a notification email of their risk if their seat were next to a positive case, enclosed with testing center information.
 * A user shall be able to log in and report daily health status: if he had symptoms or positive results of the covid-19 test, or if he just came back from another state.
-* A user shall be able to check his quarantine time(counting from 14 to 0) if he had entered that he came back from another state or country, or if he had the positive testing result.
-* The system shall generate each day and send emails to a list of students who had positive test results, a list of students who were close to those infected students in that class, and a list of professors of those classes.
 ### Nonfunctional requirements
 ##### Product requirement:
 * All information and lists of students and email lists should be updated once every 24 hours. The website should be available 24/24. Downtime for maintenance should be informed in advance by mail. The website interface should be user-friendly. 
 ##### Organizational requirement:
-* Each student shall authenticate themselves by their CID, username, and password; and professors are verified and identified by the information they input when they put the seating charts.
-##### External requirement:
-* The system shall keep the identity of all infected students and faculties anonymous. 
+* Each user shall authenticate themselves by their email, username, and password.
+##### External requirement: 
 * The system will ensure email security is provided and there are no affiliate links, malware, or phishing attempts in every email sent by the system.
 #### Usability
 ##### Ease of use: 
 ###### Goal: students and professors can use the program with no training. 
-* Requirements: There must be at least two videos to introduce how to use the website to students. The percentage of students who watched the video and made an error compared to the total users should be lower than 1/100.
+* Requirements: There must be a detailed user manual explaining the process. 
 ##### Speed and capacity:
 ###### Goal: the webpage should be fast to load, the service for sending email should be reliable.
 * Requirements: load page speed should never exceed 5 seconds using ASU WIFI. The rate of failure to send the student’s information to the server should be lower than 1/1000. If such cases happen, a notification from the page should be delivered to the student immediately or an email should come later in the day. The server that sends emails should have a capacity of 2000 emails a day. 
@@ -97,7 +93,7 @@
 ![](https://user-images.githubusercontent.com/71451066/97128437-56e6a500-170a-11eb-9283-bfa1793210bc.PNG)
 #### Packaging
 * Users will be asked to sign up to create their account when they first visit the web application.
-* There are many functions on the web applications that users can use such as About for website's information, seating charts in their classes, and testing information.
+* There are many functions on the web applications that users can use such as About for website information, seating charts in their classes, and testing information.
 #### Legal
 * We as the creator of Rapid Contact Tracer will not trade, sell our users' information in anyway shape, or form. All data will be used purely for the academic purpose of this project and will be kept safe to the best of our ability. 
 ### System models
